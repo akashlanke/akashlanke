@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="170" viewBox="0 0 460 170">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#f72585"><animate attributeName="stop-color" values="#f72585;#7209b7;#36bcf7;#f72585" dur="6s" repeatCount="indefinite"/></stop>
+<stop offset="100%" stop-color="#36bcf7"><animate attributeName="stop-color" values="#36bcf7;#f72585;#7209b7;#36bcf7" dur="6s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<style>
+.title{font:700 17px 'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;fill:#f0f6fc}
+.desc{font:400 12.5px 'Segoe UI',Ubuntu,'Helvetica Neue',sans-serif;fill:#c9d1d9}
+.meta{font:600 11px 'Segoe UI',Ubuntu,sans-serif;fill:#36bcf7;letter-spacing:.4px}
+.tag{font:600 11px 'Segoe UI',Ubuntu,sans-serif;fill:#e6edf3}
+.card{animation:fade .9s ease-out 0.60s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+</style>
+</defs>
+<g class="card">
+<rect x="1.5" y="1.5" width="457" height="167" rx="14" fill="#0d1117" stroke="url(#g)" stroke-width="2.5"/>
+<text x="24" y="38" class="title">⚙️  PipelineIQ</text>
+<text x="24" y="66" class="desc">Multi-agent automation of the software development lifecycle,</text><text x="24" y="84" class="desc">running on Gemma 4.</text>
+<text x="24" y="104" class="meta">Hacktoberfest Hack Day Milano</text>
+<rect x="24" y="132" rx="10" width="97" height="22" fill="#161b22" stroke="#30363d"/><text x="72.5" y="147" text-anchor="middle" class="tag">Multi-agent</text><rect x="129" y="132" rx="10" width="69" height="22" fill="#161b22" stroke="#30363d"/><text x="163.5" y="147" text-anchor="middle" class="tag">Gemma 4</text><rect x="206" y="132" rx="10" width="62" height="22" fill="#161b22" stroke="#30363d"/><text x="237.0" y="147" text-anchor="middle" class="tag">Python</text>
+</g>
+</svg>
