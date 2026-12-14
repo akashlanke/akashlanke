@@ -2,10 +2,6 @@
   <img src="./assets/header.svg" width="100%" alt="Akash Lanke — AI Engineer in the making"/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/akashlanke"><img src="https://wsrv.nl/?url=github.com/akashlanke.png&w=360&h=360&fit=cover&mask=circle" width="160" alt="Akash Lanke"/></a>
-</p>
-
 <h3 align="center">Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="wave"/> I'm Akash</h3>
 
 <p align="center">
