@@ -1,6 +1,5 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akash%20Lanke&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20in%20the%20making%20%E2%80%A2%20Data%20Science%20%40%20University%20of%20Parma&descAlignY=58&descSize=17" alt="header"/>
+  <img src="./assets/header.svg" width="100%" alt="Akash Lanke — AI Engineer in the making"/>
 </p>
 
 <h3 align="center">Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="wave"/> I'm Akash</h3>
@@ -141,5 +140,5 @@ class AkashLanke:
 <p align="center"><i>"Models propose, code verifies."</i></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=140&section=footer&text=Thanks%20for%20visiting%20%E2%9C%A8&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0f3a,50:151a3a,100:0b0f1f&height=140&section=footer&text=Thanks%20for%20visiting%20%E2%9C%A8&fontSize=26&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
 </p>
